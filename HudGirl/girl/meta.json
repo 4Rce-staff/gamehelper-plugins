@@ -1,0 +1,642 @@
+{
+ "pixelsPerMeter": 230,
+ "walkStride": 324.1875193675731,
+ "crouchStride": 108.38941114962633,
+ "knockReach": 80.65750381838163,
+ "clips": {
+  "stand": {
+   "fps": 60,
+   "frames": 240,
+   "loop": true,
+   "x": -73.00000000000003,
+   "y": -373.00000000000006,
+   "width": 142,
+   "height": 375
+  },
+  "wave": {
+   "fps": 60,
+   "frames": 96,
+   "loop": true,
+   "x": -95.00000000000003,
+   "y": -400.00000000000006,
+   "width": 160,
+   "height": 402
+  },
+  "walk": {
+   "fps": 120,
+   "frames": 132,
+   "loop": true,
+   "x": -131,
+   "y": -377,
+   "width": 237,
+   "height": 383
+  },
+  "turn_right": {
+   "fps": 60,
+   "frames": 18,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 160,
+   "height": 378
+  },
+  "scare": {
+   "fps": 60,
+   "frames": 48,
+   "loop": false,
+   "x": -70.00000000000003,
+   "y": -391.00000000000006,
+   "width": 200,
+   "height": 393
+  },
+  "t_dance": {
+   "fps": 60,
+   "frames": 144,
+   "loop": true,
+   "x": -148,
+   "y": -431,
+   "width": 297,
+   "height": 435
+  },
+  "t_spin": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -159,
+   "y": -386,
+   "width": 319,
+   "height": 374
+  },
+  "t_stretch": {
+   "fps": 60,
+   "frames": 180,
+   "loop": false,
+   "x": -157,
+   "y": -421,
+   "width": 315,
+   "height": 437
+  },
+  "t_yawn": {
+   "fps": 60,
+   "frames": 144,
+   "loop": false,
+   "x": -83,
+   "y": -373,
+   "width": 147,
+   "height": 375
+  },
+  "t_look": {
+   "fps": 60,
+   "frames": 180,
+   "loop": true,
+   "x": -80,
+   "y": -374,
+   "width": 173,
+   "height": 376
+  },
+  "t_bow": {
+   "fps": 60,
+   "frames": 132,
+   "loop": false,
+   "x": -60,
+   "y": -374,
+   "width": 129,
+   "height": 376
+  },
+  "t_peace": {
+   "fps": 60,
+   "frames": 132,
+   "loop": false,
+   "x": -139,
+   "y": -383,
+   "width": 206,
+   "height": 385
+  },
+  "t_kiss": {
+   "fps": 60,
+   "frames": 132,
+   "loop": false,
+   "x": -119,
+   "y": -373,
+   "width": 185,
+   "height": 375
+  },
+  "t_clap": {
+   "fps": 60,
+   "frames": 48,
+   "loop": true,
+   "x": -72,
+   "y": -380,
+   "width": 128,
+   "height": 382
+  },
+  "t_wheel": {
+   "fps": 60,
+   "frames": 96,
+   "loop": false,
+   "x": -266,
+   "y": -438,
+   "width": 532,
+   "height": 441
+  },
+  "t_lie": {
+   "fps": 60,
+   "frames": 144,
+   "loop": true,
+   "x": -247,
+   "y": -152,
+   "width": 330,
+   "height": 163
+  },
+  "t_meditate": {
+   "fps": 60,
+   "frames": 180,
+   "loop": true,
+   "x": -86,
+   "y": -244,
+   "width": 172,
+   "height": 231
+  },
+  "t_ouch": {
+   "fps": 60,
+   "frames": 120,
+   "loop": false,
+   "x": -136,
+   "y": -251,
+   "width": 264,
+   "height": 252
+  },
+  "run": {
+   "fps": 120,
+   "frames": 72,
+   "loop": true,
+   "x": -174,
+   "y": -375,
+   "width": 337,
+   "height": 378
+  },
+  "scramble": {
+   "fps": 120,
+   "frames": 108,
+   "loop": true,
+   "x": -87,
+   "y": -178,
+   "width": 238,
+   "height": 187
+  },
+  "slide": {
+   "fps": 60,
+   "frames": 48,
+   "loop": true,
+   "x": -136,
+   "y": -287,
+   "width": 273,
+   "height": 286
+  },
+  "balance": {
+   "fps": 60,
+   "frames": 120,
+   "loop": true,
+   "x": -157,
+   "y": -378,
+   "width": 315,
+   "height": 382
+  },
+  "in_run": {
+   "fps": 60,
+   "frames": 12,
+   "loop": false,
+   "x": -109,
+   "y": -376,
+   "width": 201,
+   "height": 379
+  },
+  "in_scramble": {
+   "fps": 60,
+   "frames": 18,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 242,
+   "height": 386
+  },
+  "in_slide": {
+   "fps": 60,
+   "frames": 27,
+   "loop": false,
+   "x": -135,
+   "y": -376,
+   "width": 275,
+   "height": 379
+  },
+  "in_balance": {
+   "fps": 60,
+   "frames": 21,
+   "loop": false,
+   "x": -157,
+   "y": -373,
+   "width": 315,
+   "height": 375
+  },
+  "in_wave": {
+   "fps": 60,
+   "frames": 21,
+   "loop": false,
+   "x": -152,
+   "y": -400,
+   "width": 217,
+   "height": 402
+  },
+  "in_scare": {
+   "fps": 60,
+   "frames": 6,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 226,
+   "height": 378
+  },
+  "out_scare": {
+   "fps": 60,
+   "frames": 12,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 200,
+   "height": 378
+  },
+  "in_t_ouch": {
+   "fps": 60,
+   "frames": 27,
+   "loop": false,
+   "x": -114,
+   "y": -376,
+   "width": 242,
+   "height": 379
+  },
+  "out_t_ouch": {
+   "fps": 60,
+   "frames": 30,
+   "loop": false,
+   "x": -114,
+   "y": -373,
+   "width": 242,
+   "height": 376
+  },
+  "air": {
+   "fps": 60,
+   "frames": 36,
+   "loop": true,
+   "x": -89,
+   "y": -357,
+   "width": 180,
+   "height": 379
+  },
+  "air_fall": {
+   "fps": 60,
+   "frames": 36,
+   "loop": true,
+   "x": -115,
+   "y": -377,
+   "width": 240,
+   "height": 399
+  },
+  "in_air": {
+   "fps": 60,
+   "frames": 12,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 203,
+   "height": 397
+  },
+  "in_air_fall": {
+   "fps": 60,
+   "frames": 12,
+   "loop": false,
+   "x": -100,
+   "y": -376,
+   "width": 226,
+   "height": 381
+  },
+  "in_t_dance": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -153,
+   "y": -373,
+   "width": 303,
+   "height": 375
+  },
+  "in_t_spin": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -158,
+   "y": -386,
+   "width": 313,
+   "height": 389
+  },
+  "in_t_stretch": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 133,
+   "height": 375
+  },
+  "in_t_yawn": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 133,
+   "height": 375
+  },
+  "in_t_look": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -93,
+   "y": -374,
+   "width": 183,
+   "height": 376
+  },
+  "in_t_bow": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 136,
+   "height": 375
+  },
+  "in_t_peace": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 135,
+   "height": 375
+  },
+  "in_t_kiss": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 134,
+   "height": 375
+  },
+  "in_t_clap": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -77,
+   "y": -373,
+   "width": 142,
+   "height": 375
+  },
+  "in_t_wheel": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 136,
+   "height": 375
+  },
+  "in_t_lie": {
+   "fps": 60,
+   "frames": 48,
+   "loop": false,
+   "x": -191,
+   "y": -373,
+   "width": 331,
+   "height": 389
+  },
+  "in_t_meditate": {
+   "fps": 60,
+   "frames": 36,
+   "loop": false,
+   "x": -99,
+   "y": -373,
+   "width": 198,
+   "height": 376
+  },
+  "about": {
+   "fps": 60,
+   "frames": 7,
+   "loop": false,
+   "x": -68,
+   "y": -373,
+   "width": 136,
+   "height": 375
+  },
+  "point": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -46,
+   "y": -378,
+   "width": 165,
+   "height": 380
+  },
+  "hide": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -81,
+   "y": -247,
+   "width": 162,
+   "height": 250
+  },
+  "pet": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -76,
+   "y": -377,
+   "width": 131,
+   "height": 379
+  },
+  "hang": {
+   "fps": 60,
+   "frames": 96,
+   "loop": true,
+   "x": -55,
+   "y": -443,
+   "width": 108,
+   "height": 440
+  },
+  "sit_globe": {
+   "fps": 60,
+   "frames": 192,
+   "loop": true,
+   "x": -93,
+   "y": -183,
+   "width": 186,
+   "height": 302
+  },
+  "in_point": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -91,
+   "y": -376,
+   "width": 209,
+   "height": 378
+  },
+  "in_hide": {
+   "fps": 60,
+   "frames": 18,
+   "loop": false,
+   "x": -114,
+   "y": -373,
+   "width": 212,
+   "height": 376
+  },
+  "in_pet": {
+   "fps": 60,
+   "frames": 15,
+   "loop": false,
+   "x": -78,
+   "y": -373,
+   "width": 143,
+   "height": 375
+  },
+  "in_sit_globe": {
+   "fps": 60,
+   "frames": 36,
+   "loop": false,
+   "x": -92,
+   "y": -373,
+   "width": 184,
+   "height": 492
+  },
+  "aim_ahead": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -135,
+   "y": -513,
+   "width": 220,
+   "height": 514,
+   "arrowX": -24.96784429153041,
+   "arrowY": -413.58943477711153,
+   "arrowDx": 0,
+   "arrowDy": -1
+  },
+  "aim_left": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -237,
+   "y": -420,
+   "width": 301,
+   "height": 421,
+   "arrowX": -166.5085495571598,
+   "arrowY": -353.62302920804035,
+   "arrowDx": -0.7295372041400852,
+   "arrowDy": -0.6839411288813297
+  },
+  "aim_right": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -59,
+   "y": -421,
+   "width": 297,
+   "height": 422,
+   "arrowX": 166.50856985721146,
+   "arrowY": -353.62304397032466,
+   "arrowDx": 0.7295372041400846,
+   "arrowDy": -0.6839411288813304
+  },
+  "ready": {
+   "fps": 60,
+   "frames": 72,
+   "loop": true,
+   "x": -98,
+   "y": -302,
+   "width": 181,
+   "height": 303
+  },
+  "roll": {
+   "fps": 60,
+   "frames": 36,
+   "loop": false,
+   "x": -139,
+   "y": -199,
+   "width": 279,
+   "height": 231
+  },
+  "in_ready": {
+   "fps": 60,
+   "frames": 18,
+   "loop": false,
+   "x": -104,
+   "y": -373,
+   "width": 225,
+   "height": 384
+  },
+  "in_roll": {
+   "fps": 60,
+   "frames": 7,
+   "loop": false,
+   "x": -98,
+   "y": -302,
+   "width": 180,
+   "height": 324
+  },
+  "in_aim_ahead": {
+   "fps": 60,
+   "frames": 11,
+   "loop": false,
+   "x": -139,
+   "y": -364,
+   "width": 224,
+   "height": 365
+  },
+  "in_aim_left": {
+   "fps": 60,
+   "frames": 11,
+   "loop": false,
+   "x": -159,
+   "y": -357,
+   "width": 241,
+   "height": 358
+  },
+  "in_aim_right": {
+   "fps": 60,
+   "frames": 11,
+   "loop": false,
+   "x": -98,
+   "y": -356,
+   "width": 322,
+   "height": 357
+  },
+  "skate": {
+   "fps": 120,
+   "frames": 192,
+   "loop": true,
+   "x": -114,
+   "y": -382,
+   "width": 265,
+   "height": 383
+  },
+  "in_skate": {
+   "fps": 60,
+   "frames": 27,
+   "loop": false,
+   "x": -114,
+   "y": -382,
+   "width": 263,
+   "height": 387
+  }
+ },
+ "runStride": 671.0816936460882
+}
