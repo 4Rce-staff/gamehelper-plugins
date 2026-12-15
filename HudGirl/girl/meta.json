@@ -636,6 +636,177 @@
    "y": -382,
    "width": 263,
    "height": 387
+  },
+  "drop": {
+   "fps": 60,
+   "frames": 36,
+   "loop": true,
+   "x": -137,
+   "y": -213,
+   "width": 274,
+   "height": 260
+  },
+  "drop_land": {
+   "fps": 60,
+   "frames": 33,
+   "loop": false,
+   "x": -157,
+   "y": -196,
+   "width": 314,
+   "height": 315
+  },
+  "k_ollie": {
+   "fps": 60,
+   "frames": 54,
+   "loop": false,
+   "x": -117,
+   "y": -401,
+   "width": 274,
+   "height": 402
+  },
+  "k_kickflip": {
+   "fps": 60,
+   "frames": 60,
+   "loop": false,
+   "x": -117,
+   "y": -418,
+   "width": 273,
+   "height": 419
+  },
+  "k_heelflip": {
+   "fps": 60,
+   "frames": 60,
+   "loop": false,
+   "x": -117,
+   "y": -418,
+   "width": 273,
+   "height": 419
+  },
+  "k_shove": {
+   "fps": 60,
+   "frames": 60,
+   "loop": false,
+   "x": -117,
+   "y": -401,
+   "width": 273,
+   "height": 402
+  },
+  "k_treflip": {
+   "fps": 60,
+   "frames": 72,
+   "loop": false,
+   "x": -117,
+   "y": -436,
+   "width": 274,
+   "height": 437
+  },
+  "k_grab": {
+   "fps": 60,
+   "frames": 78,
+   "loop": false,
+   "x": -119,
+   "y": -393,
+   "width": 283,
+   "height": 394
+  },
+  "k_hippie": {
+   "fps": 60,
+   "frames": 66,
+   "loop": false,
+   "x": -117,
+   "y": -441,
+   "width": 270,
+   "height": 442
+  },
+  "k_turn": {
+   "fps": 60,
+   "frames": 54,
+   "loop": false,
+   "x": -155,
+   "y": -383,
+   "width": 311,
+   "height": 384
+  },
+  "k_spin": {
+   "fps": 60,
+   "frames": 72,
+   "loop": false,
+   "x": -153,
+   "y": -395,
+   "width": 314,
+   "height": 396
+  },
+  "k_manual": {
+   "fps": 60,
+   "frames": 108,
+   "loop": false,
+   "x": -177,
+   "y": -396,
+   "width": 326,
+   "height": 397
+  },
+  "k_nose": {
+   "fps": 60,
+   "frames": 108,
+   "loop": false,
+   "x": -114,
+   "y": -392,
+   "width": 340,
+   "height": 393
+  },
+  "k_swan": {
+   "fps": 60,
+   "frames": 120,
+   "loop": false,
+   "x": -217,
+   "y": -407,
+   "width": 377,
+   "height": 408
+  },
+  "k_crouch": {
+   "fps": 60,
+   "frames": 96,
+   "loop": false,
+   "x": -120,
+   "y": -382,
+   "width": 269,
+   "height": 383
+  },
+  "k_wave": {
+   "fps": 60,
+   "frames": 108,
+   "loop": false,
+   "x": -126,
+   "y": -429,
+   "width": 282,
+   "height": 430
+  },
+  "k_dance": {
+   "fps": 60,
+   "frames": 144,
+   "loop": false,
+   "x": -146,
+   "y": -413,
+   "width": 298,
+   "height": 414
+  },
+  "k_sit": {
+   "fps": 60,
+   "frames": 156,
+   "loop": false,
+   "x": -124,
+   "y": -382,
+   "width": 273,
+   "height": 383
+  },
+  "k_handstand": {
+   "fps": 60,
+   "frames": 156,
+   "loop": false,
+   "x": -211,
+   "y": -463,
+   "width": 477,
+   "height": 464
   }
  },
  "runStride": 671.0816936460882
